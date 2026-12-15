@@ -135,6 +135,7 @@ footer {
   <a href="#autopsy">Game Autopsy</a>
   <a href="#rocket">Rocket Game</a>
   <a href="#human-design">Human Design</a>
+  <a href="#3d-scanner">3D Scanner</a>
 </nav>
 
 <main>
@@ -276,6 +277,44 @@ footer {
 <h3>Reflection</h3>
 <p>This activity showed me that designing for another person starts with understanding their actual problem. It is easy to come up with random ideas, but the ideas need to fit what the person needs and be practical to build.</p>
 </section>
+
+
+<!-- 3D SCANNER PROJECT -->
+<section class="entry" id="3d-scanner">
+<span class="tag">3D Scanner Project • Final Progress</span>
+<h2>Building a 3D Scanner</h2>
+
+<h3>Overview</h3>
+<p>Over the past four weeks, Eli and I worked on building a 3D scanner. The goal was to use a distance sensor and stepper motors to collect measurements and turn them into a visual model. We wanted the scanner to measure objects in different directions and eventually create a 3D representation of them.</p>
+
+<h3>Building and Testing</h3>
+<p>We started by getting the distance sensor to read measurements. After that, we worked on getting the stepper motor to spin so it could move the sensor and collect data from different angles.</p>
+
+<p>One of our biggest challenges was wiring everything correctly. We shorted quite a few things while building and testing, which meant we had to spend time figuring out what went wrong and getting things working again. It definitely wasn't a smooth process.</p>
+
+<p>We originally planned to use two stepper motors, one for each direction of movement. However, we ran out of time and ended up using only one motor. Even with one motor, we were able to make some progress toward scanning in two directions.</p>
+
+<h3>Controlling the Scanner</h3>
+<p>We got the stepper motor spinning, and I also made it possible to physically turn the motor 90 degrees to switch between the X and Y axes. We added a button that lets us toggle between the two directions of movement. This allowed us to collect measurements in different directions without having to completely rebuild the setup.</p>
+
+<h3>Using AI and Python</h3>
+<p>One of the more interesting parts was turning the sensor measurements into something visual. With help from an AI tool, I used the data collected by the distance sensor to make a Python program that plots the measurements. This helped us see the data instead of just looking at a bunch of numbers.</p>
+
+<p>AI was useful because writing the plotting code and figuring out how to work with the sensor data in Python was difficult. I used it to help turn the readings into a visual plot and work through the code.</p>
+
+<h3>Problems and Debugging</h3>
+<p>Although we got the sensor and motor working, the Python plotting program still needs some work. Sometimes it only plots a few points instead of showing all the measurements. The plotting code isn't fully tuned yet, so the results aren't always consistent.</p>
+
+<p>We also didn't have enough time to add the second stepper motor. This meant our scanner wasn't able to automatically move in both directions like we originally planned.</p>
+
+<h3>Final Result and Reflection</h3>
+<p>By the end of the project, we had a working distance sensor, a spinning stepper motor, a way to switch between the X and Y directions, and a Python program that could plot some of the collected data.</p>
+
+<p>Even though we didn't finish the full 3D scanner, I learned a lot about wiring, motors, sensors, collecting data, and using Python to visualize information. I also learned that getting separate parts working doesn't always mean the whole system will work perfectly together.</p>
+
+<p class="note"><b>Current status:</b> Most of the main parts are working, but the data plotting still needs debugging and the second stepper motor was not completed.</p>
+</section>
+
 
 </main>
 
