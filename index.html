@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innovator's Journal</title>
+
+<style>
+:root {
+  --paper: #fff9df;
+  --card: #fffdf3;
+  --ink: #514632;
+  --heading: #806532;
+  --line: #e6d68d;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  line-height: 1.65;
+}
+
+header {
+  padding: 42px 20px 30px;
+  text-align: center;
+  background: #fff6d2;
+  border-bottom: 1px solid var(--line);
+}
+
+h1 {
+  margin: 0;
+  color: var(--heading);
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+header p { color: #827963; }
+
+nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  background: #fffdf3;
+  border-bottom: 1px solid var(--line);
+  z-index: 5;
+}
+
+nav a {
+  color: var(--heading);
+  text-decoration: none;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: .9rem;
+}
+
+nav a:hover { background: #f4ebc9; }
+
+main {
+  width: min(900px, calc(100% - 32px));
+  margin: 34px auto 70px;
+}
+
+.entry {
+  scroll-margin-top: 85px;
+  margin-bottom: 22px;
+  padding: 27px 30px;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+}
+
+.entry h2 {
+  margin-top: 0;
+  color: var(--heading);
+  font-size: 1.35rem;
+}
+
+.entry h3 {
+  color: var(--heading);
+  font-size: 1rem;
+}
+
+.tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 9px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: #827963;
+  font-size: .75rem;
+}
+
+.note {
+  padding: 10px 13px;
+  background: #faf3d9;
+  border-left: 3px solid #a88a45;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  color: #827963;
+}
+
+@media (max-width: 600px) {
+  .entry { padding: 22px 19px; }
+  nav { gap: 2px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <p>ENGINEERING • IDEAS • PROJECTS</p>
+  <h1>Innovator's Journal</h1>
+  <p>A place to keep track of what I make, try, and learn.</p>
+</header>
+
+<nav>
+  <a href="#about">About Me</a>
+  <a href="#cardboard">Cardboard Challenge</a>
+  <a href="#reaction">Arduino Game</a>
+  <a href="#scanner">2D Scanner</a>
+  <a href="#autopsy">Game Autopsy</a>
+  <a href="#rocket">Rocket Game</a>
+  <a href="#human-design">Human Design</a>
+</nav>
+
+<main>
+
+<p>These entries show some of the projects and ideas I've worked on in class. Not every project worked perfectly, but I still learned from trying things and fixing problems.</p>
+
+<!-- ABOUT ME -->
+<section class="entry" id="about">
+<span class="tag">Introduction</span>
+<h2>About Me</h2>
+
+<p>Hi! I'm a high school student who likes designing and creating things. I enjoy building things and figuring out how they work. I do both VEX and FTC robotics, where I work on designing, building, and programming robots. I'm also interested in rocketry, and working with my team has helped me learn more about engineering and complex systems.</p>
+
+<h3>My Interests</h3>
+<ul>
+<li>Robotics</li>
+<li>Rocketry</li>
+<li>Building and designing things</li>
+</ul>
+
+<h3>My Goals</h3>
+<ul>
+<li>Make Worlds again in both VEX and FTC.</li>
+<li>Build a rocket and inspire more people.</li>
+<li>Keep learning new skills and trying new projects.</li>
+</ul>
+</section>
+
+<!-- THINK OUTSIDE THE BOX -->
+<section class="entry" id="cardboard">
+<span class="tag">Design Challenge</span>
+<h2>Think Outside the Box: Cardboard Solutions</h2>
+
+<p>For this activity, I used cardboard to make four different objects that could solve everyday problems. I made a cup, glasses, a chair, and a knife. Each one had a different purpose.</p>
+
+<ul>
+<li><b>Cup:</b> A way to hold and drink water.</li>
+<li><b>Glasses:</b> A way to help someone see the board better.</li>
+<li><b>Chair:</b> A place to sit and rest your legs.</li>
+<li><b>Knife:</b> A tool for spreading condiments on a bagel.</li>
+</ul>
+
+<p>This made me think about how one material can be used in different ways. Cardboard is not the strongest material, but it was useful for quickly testing ideas and making rough versions of objects.</p>
+</section>
+
+<!-- ARDUINO REACTION GAME -->
+<section class="entry" id="reaction">
+<span class="tag">Arduino • Electronics</span>
+<h2>Arduino Reaction Time Game</h2>
+
+<p>I worked on an Arduino game that measures how quickly someone can react. It uses a green LED, a red LED, a button, and a display. The LEDs give the player signals, and the player presses the button when it's time to react.</p>
+
+<p>The Arduino measures the time between the signal and the button press, then shows the reaction time on the display. This project helped me practice using inputs and outputs together and understand how the Arduino can measure time.</p>
+</section>
+
+<!-- 2D SCANNER -->
+<section class="entry" id="scanner">
+<span class="tag">3D Scanner Project • Prototype 1</span>
+<h2>Working Toward a Simple Spinning 2D Scanner</h2>
+
+<p>The goal was to make a simple spinning 2D scanner as a first test for a more advanced 3D scanner. I started by working with a distance sensor and trying to get it to collect measurements as part of the scanner.</p>
+
+<p>I was able to get the sensor to read distance, which was a good first step. However, I ran into problems getting the full scanner setup to work the way I wanted. I spent time debugging, but I did not get a working spinning scanner finished.</p>
+
+<p class="note"><b>Result:</b> The distance sensor worked, but the full prototype did not. I still need to figure out what is stopping the scanner from working before moving on to the 3D version.</p>
+</section>
+
+<!-- AI GAME AUTOPSY -->
+<section class="entry" id="autopsy">
+<span class="tag">Code • Game Analysis</span>
+<h2>AI-Generated Game: Code Autopsy</h2>
+
+<p>For this activity, I used an AI tool to help generate a simple video game. After getting it running, the goal was to look through the code and understand how the different parts worked instead of treating it like a mystery.</p>
+
+<h3>Parts of the Code</h3>
+<ul>
+<li><b>Game loop:</b> This keeps the game running and updates it over and over.</li>
+<li><b>Player controls:</b> This checks for keyboard input so the player can move or do something in the game.</li>
+<li><b>Collision checking:</b> This checks whether game objects touch, which can trigger an event in the game.</li>
+</ul>
+
+<h3>Testing a Change</h3>
+<p>A useful way to test the code is to change a value, such as the player's movement speed, and run the game again. That makes it easier to see how one small part of the code affects what happens on screen.</p>
+
+<p class="note">I focused on understanding the structure of the game and how changing code can change the result. I still need to add the exact code sections and the specific change I tested.</p>
+</section>
+
+<!-- ROCKET GAME -->
+<section class="entry" id="rocket">
+<span class="tag">Arduino • Python • PyGame</span>
+<h2>Controlling a Rocket Game with a Joystick</h2>
+
+<h3>Plan</h3>
+<p>I chose a joystick as the sensor because it gives movement values that can be used to control a game. I wanted to use it to move a rocket ship around the screen.</p>
+
+<h3>Process</h3>
+<p>I worked on getting the Arduino to read the joystick and send its values through the serial connection. Then I used PySerial in Python to read that information and connect it to the controls in a PyGame project.</p>
+
+<h3>Result</h3>
+<p>The joystick controlled a rocket ship, and the goal was to dodge meteors. This connected the Arduino hardware to a game running on my laptop. It was interesting to see a physical controller affect something on the screen.</p>
+</section>
+
+<!-- HUMAN CENTERED DESIGN -->
+<section class="entry" id="human-design">
+<span class="tag">Human-Centered Design</span>
+<h2>Designing Something to Help Someone Wake Up</h2>
+
+<h3>Interview</h3>
+<p>I talked with a family member about a problem he deals with: having a hard time waking up. I wanted to understand what makes mornings difficult and think of a design that could help. I'm keeping his name private.</p>
+
+<h3>Problem</h3>
+<p>The main problem I focused on was finding a way to wake someone up more effectively. A possible solution should get the person's attention, be reliable, and be safe to use.</p>
+
+<h3>Raw Ideas</h3>
+<ul>
+<li>A tennis ball launcher that tosses a soft ball.</li>
+<li>A device that opens the dog's cage so the dog can wake him up.</li>
+<li>A vibration plate under the bed.</li>
+<li>A bed that slowly tilts.</li>
+<li>A light that gets brighter over time.</li>
+<li>An alarm that moves around the room.</li>
+<li>A vibrating pillow.</li>
+<li>A device that shakes the bed frame.</li>
+<li>A speaker that plays a gradually louder sound.</li>
+<li>A bedside fan that turns on at alarm time.</li>
+<li>An alarm that requires getting out of bed to turn it off.</li>
+</ul>
+
+<h3>Three Ideas to Develop</h3>
+<ul>
+<li><b>Tennis ball launcher:</b> A launcher that sends a soft ball toward the bed to get the person's attention.</li>
+<li><b>Dog wake-up idea:</b> A controlled way to let the dog out of its cage in the morning. This would need to be designed carefully so the dog stays safe.</li>
+<li><b>Vibration plate:</b> A plate near or under the bed that vibrates when the alarm goes off.</li>
+</ul>
+
+<h3>Experiment and Next Steps</h3>
+<p>I have not chosen and finished a final design yet. The next step is to compare the ideas, decide which one is safest and most realistic, and make a small test of it.</p>
+
+<h3>Reflection</h3>
+<p>This activity showed me that designing for another person starts with understanding their actual problem. It is easy to come up with random ideas, but the ideas need to fit what the person needs and be practical to build.</p>
+</section>
+
+</main>
+
+<footer>My Innovator's Journal • A work in progress</footer>
+
+</body>
+</html>
